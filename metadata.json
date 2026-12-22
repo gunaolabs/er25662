@@ -1,0 +1,6 @@
+{
+  "name": "Forma3D",
+  "description": "A browser-based 3D modeling, rigging, and keyframe animation studio with mesh sculpting, automatic bone skinning, dope sheet timeline, and GLB/OBJ export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
